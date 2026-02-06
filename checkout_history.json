@@ -1,0 +1,10 @@
+[
+  {
+    "checkout_id": "f2879508-e680-4e3c-a16e-8abb88ef1b17",
+    "book_id": "06b409a0-50ae-465f-b5d8-4c67b92cf6f5",
+    "email": "bob@bob.com",
+    "checkout_date": "2026-02-05T20:59:12.627389",
+    "due_date": "2026-03-07T20:59:12.627400",
+    "return_date": "2026-02-05T20:59:40.864924"
+  }
+]
